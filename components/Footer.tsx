@@ -115,7 +115,10 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 text-sm text-white/60 sm:flex-row">
+      </div>
+
+      <div className="bg-[#152238] text-sm text-white/60">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 py-8 sm:flex-row sm:px-6 lg:px-8">
           <div>
             <p>
               &copy; {new Date().getFullYear()} {company.name}. All rights reserved.
