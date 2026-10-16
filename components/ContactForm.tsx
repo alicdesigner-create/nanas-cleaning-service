@@ -112,7 +112,7 @@ export default function ContactForm() {
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <label htmlFor="serviceArea" className="mb-1.5 block text-sm font-semibold text-navy">
-            Where is the home or building located?
+            Where is the facility located?
           </label>
           <input
             id="serviceArea"
@@ -246,7 +246,7 @@ export default function ContactForm() {
         disabled={state.submitting}
         className="w-full rounded-full bg-blue px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-blue/20 transition-all hover:-translate-y-0.5 hover:bg-navy sm:w-auto"
       >
-        {state.submitting ? "Sending..." : "Request a Free Quote"}
+        {state.submitting ? "Sending..." : "Send Request"}
       </button>
     </form>
   );
